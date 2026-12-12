@@ -1,5 +1,14 @@
 # Koalix CRM Production Docker Container
 
+> **This repository covers KoalixCRM 1.14 only.** It installs `koalix-crm==1.14.0` and is not updated to
+> KoalixCRM v2.0.0. From v2.0.0 on, KoalixCRM ships its own container images
+> (`ghcr.io/koalixswitzerland/koalixcrm_django`, `ghcr.io/koalixswitzerland/koalixcrm_celery`) with a built-in
+> production settings module that reads the same `SQL_*`, `SECRET_KEY` and `DJANGO_ALLOWED_HOSTS` variables.
+>
+> The upgrade from 1.14 to v2.0.0 is one-way. Back up your database first, then follow the
+> [migration guide](https://github.com/KoalixSwitzerland/koalixcrm/blob/develop/docs/migration-v1.14.0-to-v2.0.0.md),
+> section [Operators of koalixcrm-prod-container (1.14)](https://github.com/KoalixSwitzerland/koalixcrm/blob/develop/docs/migration-v1.14.0-to-v2.0.0.md#operators-of-koalixcrm-prod-container-114).
+
 This repository contains the Docker configuration for creating a production-ready container for the Koalix CRM system.
 The Koalix CRM is a small and easy-to-use Customer Relationship Management system, including a basic Accounting Software.
 
